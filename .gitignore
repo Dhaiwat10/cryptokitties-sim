@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Data (large cached files)
+data/*.json
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
